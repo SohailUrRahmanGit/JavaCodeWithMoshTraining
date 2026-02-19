@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="CoreJava:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/CoreJava_jar</output-path>
+    <root id="archive" name="CoreJava.jar">
+      <element id="module-output" name="CoreJava" />
+    </root>
+  </artifact>
+</component>
